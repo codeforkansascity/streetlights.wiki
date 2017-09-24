@@ -12,5 +12,19 @@ Currently, many poles in the Kansas City metro area are still be owned by munici
 To create an aggregated database of street lights in the kansas city metro area, where a person might be able to find if a specific street light is smart, has the ability to collect data, has changed to LED or not, among other things.
 
 **additional_opportunity**
-There is additional opportunity to add whatever data is actually being collected as the database grows. Adding an API that could update it data collected in real time.
+There is additional opportunity to add whatever data is actually being collected as the database grows. Adding an API that could update data collected in real time.
 
+
+**updates to the projects**
+1. Contacted Lee's Summit (found data)
+2. Contacted KCMO (found data)
+3. Contacted Overland Park (no data yet)
+4. Contacted Gladstone (no data yet)
+5. Contacted KCP & L (waiting on response from higher-ups)
+6. Finished project canvas 
+6.5 acquired Noah on the team
+6.75 acquired Vanessa on the team
+7. Put KCMO and Lee's Summit data into arcGIS separately
+8. Cleaned Lee's Summit location data to match KCMO
+9. discussed plan for map / API hosting
+10.
