@@ -22,9 +22,14 @@ There is additional opportunity to add whatever data is actually being collected
 4. Contacted Gladstone (no data yet)
 5. Contacted KCP & L (waiting on response from higher-ups)
 6. Finished project canvas 
-6.5 acquired Noah on the team
-6.75 acquired Vanessa on the team
-7. Put KCMO and Lee's Summit data into arcGIS separately
-8. Cleaned Lee's Summit location data to match KCMO
-9. discussed plan for map / API hosting
-10.
+7. acquired Noah on the team
+8. acquired Vanessa on the team
+9. Put KCMO and Lee's Summit data into arcGIS separately
+10. Cleaned Lee's Summit location data to match KCMO
+11. discussed plan for map / API hosting
+
+**future issues**
+1. Find out types of lighting 
+2. combine the two datasets so that they are consistent. 
+3. create python program to scrape the data from CSV and put it into the program Noah created from the Google Maps API
+4. Continue to reach out to other cities for their information
